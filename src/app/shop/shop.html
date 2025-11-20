@@ -1,0 +1,13 @@
+<section id="products">
+    <div class="container-fluid">
+        <h2>Our Products</h2>
+        <!-- Products -->
+        <div class="row">
+            @for (product of products; track product.uuid) {
+            <div class="col-lg-3 col-md-6 mt-3">
+                <app-product [product]="product"></app-product>
+            </div>
+            }
+        </div>
+    </div>
+</section>

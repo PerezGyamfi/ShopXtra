@@ -1,0 +1,8 @@
+<div class="card">
+    <img class="card-img-top" [src]="product.product_img_url" [alt]="product.product_name">
+    <div class="card-body">
+        <h4 class="card-title">{{ product.product_name }}</h4>
+        <p class="card-text">GH&#8373; {{ product.product_price }}</p>
+        <a routerLink="/product/{{product.uuid}}" class="btn btn-primary">View Product</a>
+    </div>
+</div>
